@@ -13,7 +13,7 @@ Bans a user from the guild.
 
 `!kick`
 
-Usage: `!kick <user> <reason>
+Usage: `!kick <user> <reason>`
 
 Kicks a user from the guild.
 
