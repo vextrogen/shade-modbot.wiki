@@ -48,3 +48,11 @@ Shows limited info for the user.
 Usage: `!tag <create|delete|list|{tagname}> <tagname> <tag link/text>`
 
 Produces a tag which can then be called to display information.
+
+##
+
+`!warn`
+
+Usage: `!warn <user>`
+
+Warns the user tagged. **After 3 warns the user will be kicked.**
